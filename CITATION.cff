@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8698: interactive labs for organic chemistry: theory and practice (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25575652"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25575652"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25575653"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8698/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8698"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Pirali"
+    given-names: "Tracey"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0003-3936-4787"
+  - family-names: "Minassi"
+    given-names: "Alberto"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0002-3640-2912"
+  - family-names: "Galli"
+    given-names: "Ubaldina"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0003-1126-0142"
+keywords:
+  - organic chemistry
+  - functional groups
+  - reaction yield
+  - chromatography
+  - extraction
+  - pKa
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
